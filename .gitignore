@@ -1,0 +1,14 @@
+# LaTeX 编译产生的常见中间文件
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.abs
+*.toc
+*.lof
+*.lot
+*.xdv
